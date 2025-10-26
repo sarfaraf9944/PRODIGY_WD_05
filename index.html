@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2e0e6b3f6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="weather-card">
+      <h2><i class="fa-solid fa-cloud-sun"></i> Weather App</h2>
+      <input type="text" id="city" placeholder="Enter city name">
+      <button onclick="getWeather()"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+      <div id="weather-result" class="hidden"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
